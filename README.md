@@ -26,8 +26,4 @@ streamlit run streamlit_eval.py
 - `detailed_search_results_final.json`: Contains the top-5 search results for various queries across different methods.
 - `iaa_queries_50.txt`: A filtered list of 50 queries used for current evaluation batch.
 - `human_eval_results_final.jsonl`: Output file where evaluations are saved (ignored by git).
-
-## Evaluation Criteria
-Annotators assess results based on:
-1. **Visual Relevance**: How well the product images match the query.
-2. **Textual Relevance**: How well the metadata matches the search terms.
+- Please share this file with the task organiser once the evaluations are completed.
