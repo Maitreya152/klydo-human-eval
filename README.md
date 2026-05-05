@@ -22,6 +22,12 @@ Launch the Streamlit interface:
 streamlit run streamlit_eval.py
 ```
 
+### 3. Compute Metrics
+After collecting results, run the analysis script:
+```bash
+python3 compute_human_metrics.py human_eval_results_final.jsonl
+```
+
 ## Data Structure
 - `detailed_search_results_final.json`: Contains the top-5 search results for various queries across different methods.
 - `iaa_queries_50.txt`: A filtered list of 50 queries used for current evaluation batch.
